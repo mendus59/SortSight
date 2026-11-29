@@ -2,11 +2,11 @@
 
 **Pitch:** An interactive sorting-algorithm visualizer that highlights each line of code as it runs and lets you write your own sort and watch it work. A hand-drawn whiteboard tutorial mode explains every sort in plain English for people who have never written code.
 
-- **Live demo:** https://mendus59.github.io/SortSight/
+- **Live demo:** https://patmendus.com/SortSight/
 - **Source:** https://github.com/mendus59/SortSight
 - **Screenshot:** `docs/screenshot.png` (raw: https://raw.githubusercontent.com/mendus59/SortSight/main/docs/screenshot.png)
 - **Tutorial screenshot:** `docs/tutorial-screenshot.png` (raw: https://raw.githubusercontent.com/mendus59/SortSight/main/docs/tutorial-screenshot.png)
-- **Tutorial demo:** https://mendus59.github.io/SortSight/tutorial.html
+- **Tutorial demo:** https://patmendus.com/SortSight/tutorial.html
 - **Type:** Web app (static site, GitHub Pages)
 - **Year:** 2026
 - **Tags:** JavaScript, Algorithms, Data Visualization, Canvas, Web Workers, Education, Animation

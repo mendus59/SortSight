@@ -1,7 +1,7 @@
 # SortSight
 
 <!-- site-summary:start -->
-<!-- This section is this project's card on https://mendus59.github.io and is copied there daily.
+<!-- This section is this project's card on https://patmendus.com and is copied there daily.
      Keep it true of what's on main: one plain-text summary line (max 160 characters), then 1-6 short bullets.
      See CLAUDE.md ("Site summary"). -->
 Watch sorting algorithms run line by line, edit their code live, and compare them on the same data.
@@ -18,7 +18,7 @@ Watch sorting algorithms run line by line, edit their code live, and compare the
 
 SortSight is an interactive sorting-algorithm visualizer that runs entirely in the browser and is hosted on GitHub Pages.
 
-**Live site:** https://mendus59.github.io/SortSight/
+**Live site:** https://patmendus.com/SortSight/
 
 <!-- site-screenshot: docs/screenshot.jpg -->
 ![Screenshot of SortSight](docs/screenshot.jpg)
